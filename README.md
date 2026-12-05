@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/Cherry-0570/leetcode116/tree/master/0561-array-partition) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Cherry-0570/leetcode116/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Cherry-0570/leetcode116/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+| [2206-divide-array-into-equal-pairs](https://github.com/Cherry-0570/leetcode116/tree/master/2206-divide-array-into-equal-pairs) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Cherry-0570/leetcode116/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2942-find-words-containing-character](https://github.com/Cherry-0570/leetcode116/tree/master/2942-find-words-containing-character) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/Cherry-0570/leetcode116/tree/master/2956-find-common-elements-between-two-arrays) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0561-array-partition](https://github.com/Cherry-0570/leetcode116/tree/master/0561-array-partition) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Cherry-0570/leetcode116/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+| [2206-divide-array-into-equal-pairs](https://github.com/Cherry-0570/leetcode116/tree/master/2206-divide-array-into-equal-pairs) |
 ## Enumeration
 |  |
 | ------- |
@@ -45,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [2206-divide-array-into-equal-pairs](https://github.com/Cherry-0570/leetcode116/tree/master/2206-divide-array-into-equal-pairs) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/Cherry-0570/leetcode116/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Cherry-0570/leetcode116/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 ## Math
@@ -80,4 +83,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/Cherry-0570/leetcode116/tree/master/3038-maximum-number-of-operations-with-the-same-score-i) |
+## Bit Manipulation
+|  |
+| ------- |
+| [2206-divide-array-into-equal-pairs](https://github.com/Cherry-0570/leetcode116/tree/master/2206-divide-array-into-equal-pairs) |
 <!---LeetCode Topics End-->
