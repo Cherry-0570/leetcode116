@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/Cherry-0570/leetcode116/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2942-find-words-containing-character](https://github.com/Cherry-0570/leetcode116/tree/master/2942-find-words-containing-character) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/Cherry-0570/leetcode116/tree/master/2956-find-common-elements-between-two-arrays) |
+| [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/Cherry-0570/leetcode116/tree/master/2970-count-the-number-of-incremovable-subarrays-i) |
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/Cherry-0570/leetcode116/tree/master/3038-maximum-number-of-operations-with-the-same-score-i) |
 | [3074-apple-redistribution-into-boxes](https://github.com/Cherry-0570/leetcode116/tree/master/3074-apple-redistribution-into-boxes) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Cherry-0570/leetcode116/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Cherry-0570/leetcode116/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/Cherry-0570/leetcode116/tree/master/2970-count-the-number-of-incremovable-subarrays-i) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/Cherry-0570/leetcode116/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Hash Table
 |  |
@@ -89,4 +91,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2206-divide-array-into-equal-pairs](https://github.com/Cherry-0570/leetcode116/tree/master/2206-divide-array-into-equal-pairs) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Cherry-0570/leetcode116/tree/master/2433-find-the-original-array-of-prefix-xor) |
+## Two Pointers
+|  |
+| ------- |
+| [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/Cherry-0570/leetcode116/tree/master/2970-count-the-number-of-incremovable-subarrays-i) |
+## Binary Search
+|  |
+| ------- |
+| [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/Cherry-0570/leetcode116/tree/master/2970-count-the-number-of-incremovable-subarrays-i) |
 <!---LeetCode Topics End-->
